@@ -61,13 +61,13 @@
 
 | Collaborator | GitHub Profile | Branch Assignment | Status |
 |--------------|---------------|-------------------|--------|
-| @Zius-Global | [https://github.com/Zius-Global](https://github.com/Zius-Global) | 01-quantum-core-vqe | ✅ Invitation Sent |
-| @dt-uk | [https://github.com/dt-uk](https://github.com/dt-uk) | 04-satellite-co2-tomography | ✅ Invitation Sent |
-| @qb-eu | [https://github.com/qb-eu](https://github.com/qb-eu) | 05-pqc-blockchain-carbon | ✅ Invitation Sent |
-| @vipul-zius | [https://github.com/vipul-zius](https://github.com/vipul-zius) | 03-rsofc-dual-catalyst | ✅ Invitation Sent |
-| @mike-aeq | [https://github.com/mike-aeq](https://github.com/mike-aeq) | 02-mof-library-drisorb | ✅ Invitation Sent |
-| @manav2341 | [https://github.com/manav2341](https://github.com/manav2341) | 07-process-control-kalman | ✅ Invitation Sent |
-| @muskan-dt | [https://github.com/muskan-dt](https://github.com/muskan-dt) | 08-synthesis-robotic-feedback | ✅ Invitation Sent |
+| @Zius-Global | [https://github.com/Zius-Global](https://github.com/Zius-Global) | 01-quantum-core-vqe | Collaborator |
+| @dt-uk | [https://github.com/dt-uk](https://github.com/dt-uk) | 04-satellite-co2-tomography |Collaborator |
+| @qb-eu | [https://github.com/qb-eu](https://github.com/qb-eu) | 05-pqc-blockchain-carbon | Collaborator |
+| @vipul-zius | [https://github.com/vipul-zius](https://github.com/vipul-zius) | 03-rsofc-dual-catalyst | Collaborator |
+| @mike-aeq | [https://github.com/mike-aeq](https://github.com/mike-aeq) | 02-mof-library-drisorb | Collaborator |
+| @manav2341 | [https://github.com/manav2341](https://github.com/manav2341) | 07-process-control-kalman | Collaborator |
+| @muskan-dt | [https://github.com/muskan-dt](https://github.com/muskan-dt) | 08-synthesis-robotic-feedback | Collaborator |
 
 ---
 
