@@ -23,7 +23,7 @@
 
 ---
 
-**📁 CORE REPOSITORY & RESOURCES**
+**CORE REPOSITORY & RESOURCES**
 
 | Resource | URL | Description |
 |----------|-----|-------------|
@@ -46,7 +46,7 @@
 
 ---
 
-**📊 PROJECT METRICS & REPORTS**
+**PROJECT METRICS & REPORTS**
 
 | Document | URL | Description |
 |----------|-----|-------------|
@@ -71,7 +71,7 @@
 
 ---
 
-**✅ PROJECT MFOS1FEBAPIS - DEPLOYMENT VERIFIED**
+**PROJECT MFOS1FEBAPIS - DEPLOYMENT VERIFIED**
 
 ```
 Repository:     https://github.com/shellworlds/MFOS1FEBAPIS
@@ -84,7 +84,7 @@ Collaborators:  7 invited ✓
 Status:         PRODUCTION READY ✓
 ```
 
-**🚀 CLIENT INSTALLATION (TESTED & WORKING):**
+**CLIENT INSTALLATION (TESTED & WORKING):**
 
 ```bash
 curl -sSL https://raw.githubusercontent.com/shellworlds/MFOS1FEBAPIS/main/client_installers/universal/install.sh | bash
